@@ -29,7 +29,7 @@ locals {
 resource "azurerm_resource_group" "wing" {
   name     = "rg-${local.wing_slug}"
   location = var.location
-  tags     = local.tags
+  tags     = merge(local.tags, { cleaned_by = "zulfa" })
 }
 
 # Random suffix so the storage account name is unique in the world

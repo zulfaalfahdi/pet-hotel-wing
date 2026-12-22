@@ -2,3 +2,6 @@
 *.tfstate
 *.tfstate.*
 terraform.tfvars
+drift-report.txt
+drift-report.txt
+drift-report.txt
